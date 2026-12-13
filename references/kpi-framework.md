@@ -120,8 +120,8 @@
 
 | Канал | Главная метрика | Тест target | Опт. target | Масштаб target | Триггер «режем» | Daily/Weekly |
 |-------|-----------------|------------:|------------:|---------------:|-----------------|--------------|
-| Я.Поиск | CPL | ≤900 ₽ | ≤700 ₽ | ≤600 ₽ | CPL>1800 3 дня | Daily 7д, потом Weekly |
-| VK Ads | CPL | ≤1200 ₽ | ≤900 ₽ | ≤800 ₽ | CPL>2400 3 дня | Daily 7д, потом Weekly |
+| Я.Поиск | CPL | ≤910 ₽ | ≤770 ₽ | ≤700 ₽ | CPL>2100 3 дня | Daily 7д, потом Weekly |
+| VK Ads | CPL | ≤1040 ₽ | ≤880 ₽ | ≤800 ₽ | CPL>2400 3 дня | Daily 7д, потом Weekly |
 | РСЯ-ретаргет | CR клик→лид | ≥4% | ≥5% | ≥6% | CR<2% 7 дней | Weekly |
 
 ## По каналам
@@ -174,9 +174,9 @@
       "channel": "yandex_direct_search",
       "main_metric": "CPL",
       "targets_by_phase": {
-        "test": 900,
-        "optimize": 700,
-        "scale": 600
+        "test": 910,
+        "optimize": 770,
+        "scale": 700
       },
       "intermediate": {
         "ctr_target": 0.05,
@@ -184,7 +184,7 @@
         "cr_target": 0.04
       },
       "triggers": [
-        {"if": "cpl > 1800 for 3 days", "action": "pause_channel"},
+        {"if": "cpl > 2100 for 3 days", "action": "pause_channel"},
         {"if": "cpl > 1050 for 7 days", "action": "pause_bottom_connections"},
         {"if": "cpl < 490 for 7 days", "action": "increase_budget_30pct"}
       ],
